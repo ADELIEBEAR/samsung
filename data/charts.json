@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T00:35:20.018Z",
-  "updatedAt": "2026년 12월 11일 금요일 오전 9:35",
+  "generatedAt": "2026-12-11T12:20:55.167Z",
+  "updatedAt": "2026년 12월 11일 금요일 오후 9:20",
   "note": "조회 시각과 제공자의 일별 가격 기준 시각은 다릅니다. 실시간 시세가 아닙니다.",
   "charts": [
     {
@@ -10,14 +10,9 @@
       "desc": "코스피 지수",
       "symbol": "^KS11",
       "status": "available",
-      "last": 5129.73,
-      "changePct": -9.5,
+      "last": 5064.32,
+      "changePct": -12.2,
       "points": [
-        {
-          "date": "2026-10-16",
-          "close": 5668.05,
-          "observedAt": "2026-10-16T00:00:00.000Z"
-        },
         {
           "date": "2026-10-19",
           "close": 5768.01,
@@ -209,12 +204,17 @@
           "observedAt": "2026-12-09T00:00:00.000Z"
         },
         {
+          "date": "2026-12-10",
+          "close": 5351.09,
+          "observedAt": "2026-12-10T00:00:00.000Z"
+        },
+        {
           "date": "2026-12-11",
-          "close": 5129.73,
+          "close": 5064.32,
           "observedAt": "2026-12-11T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-11T00:35:20.018Z",
+      "fetchedAt": "2026-12-11T12:20:55.167Z",
       "observedAt": "2026-12-11T00:00:00.000Z",
       "expiresAt": "2026-12-18T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
@@ -227,14 +227,9 @@
       "desc": "코스닥 지수",
       "symbol": "^KQ11",
       "status": "available",
-      "last": 707.03,
-      "changePct": -11.04,
+      "last": 707.88,
+      "changePct": -12.49,
       "points": [
-        {
-          "date": "2026-10-16",
-          "close": 794.78,
-          "observedAt": "2026-10-16T00:00:00.000Z"
-        },
         {
           "date": "2026-10-19",
           "close": 808.89,
@@ -426,12 +421,17 @@
           "observedAt": "2026-12-09T00:00:00.000Z"
         },
         {
+          "date": "2026-12-10",
+          "close": 733.78,
+          "observedAt": "2026-12-10T00:00:00.000Z"
+        },
+        {
           "date": "2026-12-11",
-          "close": 707.03,
+          "close": 707.88,
           "observedAt": "2026-12-11T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-11T00:35:20.018Z",
+      "fetchedAt": "2026-12-11T12:20:55.167Z",
       "observedAt": "2026-12-11T00:00:00.000Z",
       "expiresAt": "2026-12-18T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
@@ -444,8 +444,8 @@
       "desc": "005930 추세",
       "symbol": "005930.KS",
       "status": "available",
-      "last": 177600,
-      "changePct": -18.53,
+      "last": 175900,
+      "changePct": -19.31,
       "points": [
         {
           "date": "2026-10-19",
@@ -644,11 +644,11 @@
         },
         {
           "date": "2026-12-11",
-          "close": 177600,
+          "close": 175900,
           "observedAt": "2026-12-11T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-11T00:35:20.018Z",
+      "fetchedAt": "2026-12-11T12:20:55.167Z",
       "observedAt": "2026-12-11T00:00:00.000Z",
       "expiresAt": "2026-12-18T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
@@ -661,8 +661,8 @@
       "desc": "000660 추세",
       "symbol": "000660.KS",
       "status": "available",
-      "last": 1179000,
-      "changePct": -7.67,
+      "last": 1165000,
+      "changePct": -8.77,
       "points": [
         {
           "date": "2026-10-19",
@@ -861,11 +861,11 @@
         },
         {
           "date": "2026-12-11",
-          "close": 1179000,
+          "close": 1165000,
           "observedAt": "2026-12-11T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-11T00:35:20.018Z",
+      "fetchedAt": "2026-12-11T12:20:55.167Z",
       "observedAt": "2026-12-11T00:00:00.000Z",
       "expiresAt": "2026-12-18T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
