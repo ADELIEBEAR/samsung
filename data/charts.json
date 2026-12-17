@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T11:51:40.074Z",
-  "updatedAt": "2026년 12월 17일 목요일 오후 8:51",
+  "generatedAt": "2026-12-17T14:34:52.656Z",
+  "updatedAt": "2026년 12월 17일 목요일 오후 11:34",
   "note": "조회 시각과 제공자의 일별 가격 기준 시각은 다릅니다. 실시간 시세가 아닙니다.",
   "charts": [
     {
@@ -214,7 +214,7 @@
           "observedAt": "2026-12-17T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-17T11:51:40.074Z",
+      "fetchedAt": "2026-12-17T14:34:52.656Z",
       "observedAt": "2026-12-17T00:00:00.000Z",
       "expiresAt": "2026-12-24T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
@@ -431,7 +431,7 @@
           "observedAt": "2026-12-17T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-17T11:51:40.074Z",
+      "fetchedAt": "2026-12-17T14:34:52.656Z",
       "observedAt": "2026-12-17T00:00:00.000Z",
       "expiresAt": "2026-12-24T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
@@ -648,7 +648,7 @@
           "observedAt": "2026-12-17T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-17T11:51:40.074Z",
+      "fetchedAt": "2026-12-17T14:34:52.656Z",
       "observedAt": "2026-12-17T00:00:00.000Z",
       "expiresAt": "2026-12-24T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
@@ -865,7 +865,7 @@
           "observedAt": "2026-12-17T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-17T11:51:40.074Z",
+      "fetchedAt": "2026-12-17T14:34:52.656Z",
       "observedAt": "2026-12-17T00:00:00.000Z",
       "expiresAt": "2026-12-24T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
