@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T15:16:07.906Z",
-  "updatedAt": "2026년 12월 23일 수요일 오전 12:16",
+  "generatedAt": "2026-12-23T03:40:49.845Z",
+  "updatedAt": "2026년 12월 23일 수요일 오후 12:40",
   "note": "조회 시각과 제공자의 일별 가격 기준 시각은 다릅니다. 실시간 시세가 아닙니다.",
   "charts": [
     {
@@ -10,14 +10,9 @@
       "desc": "코스피 지수",
       "symbol": "^KS11",
       "status": "available",
-      "last": 5290.34,
-      "changePct": -6.17,
+      "last": 5204.05,
+      "changePct": -13.45,
       "points": [
-        {
-          "date": "2026-10-27",
-          "close": 5638.34,
-          "observedAt": "2026-10-27T00:00:00.000Z"
-        },
         {
           "date": "2026-10-28",
           "close": 6012.44,
@@ -212,11 +207,16 @@
           "date": "2026-12-21",
           "close": 5290.34,
           "observedAt": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 5204.05,
+          "observedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-22T15:16:07.906Z",
-      "observedAt": "2026-12-21T00:00:00.000Z",
-      "expiresAt": "2026-12-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T03:40:49.845Z",
+      "observedAt": "2026-12-23T00:00:00.000Z",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKS11/history/"
@@ -227,14 +227,9 @@
       "desc": "코스닥 지수",
       "symbol": "^KQ11",
       "status": "available",
-      "last": 759.19,
-      "changePct": 2.06,
+      "last": 735.16,
+      "changePct": -4.68,
       "points": [
-        {
-          "date": "2026-10-27",
-          "close": 743.83,
-          "observedAt": "2026-10-27T00:00:00.000Z"
-        },
         {
           "date": "2026-10-28",
           "close": 771.28,
@@ -429,11 +424,16 @@
           "date": "2026-12-21",
           "close": 759.19,
           "observedAt": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 735.16,
+          "observedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-22T15:16:07.906Z",
-      "observedAt": "2026-12-21T00:00:00.000Z",
-      "expiresAt": "2026-12-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T03:40:49.845Z",
+      "observedAt": "2026-12-23T00:00:00.000Z",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EKQ11/history/"
@@ -444,19 +444,9 @@
       "desc": "005930 추세",
       "symbol": "005930.KS",
       "status": "available",
-      "last": 185600,
-      "changePct": -16.4,
+      "last": 180200,
+      "changePct": -22.33,
       "points": [
-        {
-          "date": "2026-10-27",
-          "close": 222000,
-          "observedAt": "2026-10-27T00:00:00.000Z"
-        },
-        {
-          "date": "2026-10-28",
-          "close": 242000,
-          "observedAt": "2026-10-28T00:00:00.000Z"
-        },
         {
           "date": "2026-10-29",
           "close": 232000,
@@ -646,11 +636,21 @@
           "date": "2026-12-21",
           "close": 185600,
           "observedAt": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 178900,
+          "observedAt": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 180200,
+          "observedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-22T15:16:07.906Z",
-      "observedAt": "2026-12-21T00:00:00.000Z",
-      "expiresAt": "2026-12-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T03:40:49.845Z",
+      "observedAt": "2026-12-23T00:00:00.000Z",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/005930.KS/history/"
@@ -661,19 +661,9 @@
       "desc": "000660 추세",
       "symbol": "000660.KS",
       "status": "available",
-      "last": 1247000,
-      "changePct": -7.01,
+      "last": 1186000,
+      "changePct": -22.28,
       "points": [
-        {
-          "date": "2026-10-27",
-          "close": 1341000,
-          "observedAt": "2026-10-27T00:00:00.000Z"
-        },
-        {
-          "date": "2026-10-28",
-          "close": 1487000,
-          "observedAt": "2026-10-28T00:00:00.000Z"
-        },
         {
           "date": "2026-10-29",
           "close": 1526000,
@@ -863,11 +853,21 @@
           "date": "2026-12-21",
           "close": 1247000,
           "observedAt": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1182000,
+          "observedAt": "2026-12-22T00:00:00.000Z"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1186000,
+          "observedAt": "2026-12-23T00:00:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-22T15:16:07.906Z",
-      "observedAt": "2026-12-21T00:00:00.000Z",
-      "expiresAt": "2026-12-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T03:40:49.845Z",
+      "observedAt": "2026-12-23T00:00:00.000Z",
+      "expiresAt": "2026-12-30T00:00:00.000Z",
       "timestampMeaning": "provider_daily_bar",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/000660.KS/history/"
